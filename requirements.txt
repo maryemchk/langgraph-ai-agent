@@ -1,0 +1,14 @@
+langchainlangchain
+
+langchain-google-genailangchain-google-genai
+
+langchain-corelangchain-core
+
+langgraphlanggraph
+
+python-dotenvpython-dotenv
+
+typing-extensionstyping-extensions
+
+ipykernel
+jupyter
